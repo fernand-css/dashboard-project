@@ -1,0 +1,73 @@
+
+body{
+    background: url(../images/fondo-de-arte-digital-de-japon.jpg) center no-repeat;
+    background-size: cover;
+    height: 100vh;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    text-decoration: none;
+
+}
+
+
+.card-no-logueo{
+    background: rgba(255, 255, 255, 0.15);
+    padding: 40px 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+
+p{
+    margin: auto;
+    font-size: 100px;
+    color: #FFFFFF;
+}
+
+.login-container{
+    backdrop-filter: blur(30px);
+    border: 1px solid rgb(110,110,110,0.2);
+    border-radius: 20px;
+    padding: 40px;
+    width: 360px;
+    box-shadow: 0 8px 32px, rgb(110,110,110,0.2);
+    color: rgb(0, 0, 0);
+}
+
+.login-container h2{
+    margin-bottom: 24px;
+    letter-spacing: 2px;
+
+}
+
+.login-container input{
+    width: 96%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    background-color: #f3e9dcb1;
+    font-size: 14px;
+}
+
+.login-container button{
+    width: 96%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(100deg,#799EFF,#77BEF0 );
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.login-container button:hover{
+     background: linear-gradient(100deg,#CC66DA,#9929EA );
+     transform: translateY(-2px);
+
+}
